@@ -8,7 +8,7 @@ The Version 2.000 fonts include blank placeholder glyphs for U+32FF—named *uni
 
 ## Version 2.001 Update
 
-The schedule of the Version 2.001 update will coincide with the U+32FF update described above, and will fold in additional changes, such as modified glyphs, additional glyphs, and mapping changes.
+The schedule of the Version 2.001 update will coincide with the U+32FF update described above, and will fold in additional changes, such as modified glyphs, additional glyphs, and mapping changes. My current target date for the release is 2019-04-12.
 
 ***
 That is all.
