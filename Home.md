@@ -8,7 +8,7 @@ Version 2.001 was released on **2019-04-09**. Please see the "Changes" section t
 
 ## Version 2.002 Update
 
-TBA
+Version 2.002 was released on **2020-11-03**. Please see the "Changes" section that starts on page 26 of the [official font readme file](https://github.com/adobe-fonts/source-han-sans/raw/release/SourceHanSansReadMe.pdf) for more information about what changes were made in this release.
 
 ***
 That is all.
